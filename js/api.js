@@ -57,3 +57,13 @@ function getComments(postId) {
     return unstableRequest(url)
 }
 
+
+
+
+
+
+
+
+
+
+
